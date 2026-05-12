@@ -1,0 +1,9 @@
+openai
+python-dotenv
+langchain
+langchain-community
+chromadb
+pymupdf
+sentence-transformers
+mcp
+tqdm
